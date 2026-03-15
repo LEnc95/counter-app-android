@@ -1,0 +1,26 @@
+
+# JetBrains-specific
+*.iml
+.idea/
+.gradle/
+build/
+
+# Android-specific
+local.properties
+.navigation/
+captures/
+.externalNativeBuild
+.cxx
+google-services.json
+
+# Signing files
+*.jks
+*.keystore
+
+# Built artifacts
+*.apk
+*.aab
+
+# OS-specific
+.DS_Store
+Thumbs.db
